@@ -1,5 +1,5 @@
 import React from "react";
-class Listclass extends React.component{
+class Listclass extends React.Component{
     arr=[
         {name:"sai",age:22},
         {name:"ram",age:25},
